@@ -1,0 +1,3 @@
+Model,Tuning,AUC,Precision,Recall,F1,Accuracy,Train_sec
+Gradient-Boosted Trees,CrossValidator,0.9532,0.7974,0.7825,0.7899,0.8926,435.7
+Gradient-Boosted Trees,TrainValidationSplit,0.9532,0.7974,0.7825,0.7899,0.8926,194.5
