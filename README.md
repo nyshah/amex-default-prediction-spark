@@ -11,6 +11,10 @@ This project develops and evaluates multiple machine learning models to predict 
 The objective is to identify customers who are most likely to default based on historical payment behavior, balances, spending trends, and delinquency indicators.
  
 Using Apache Spark MLlib, multiple classification algorithms were trained, tuned, and compared to determine the most effective model for large-scale credit risk prediction.
+
+The Notebook folder contains python files for all the teammates for their model.
+The results folder contains the project results.
+Visualization contains project visualizations.
  
 ---
  
